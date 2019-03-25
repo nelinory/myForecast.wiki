@@ -12,3 +12,7 @@ For more information regarding the Dark Sky ® API, please visit https://darksky.
 ## Limitations
 - Only 16:9/16:10 screen layouts (widescreen) are supported at the moment
 - Single weather location only
+
+
+## Configuration
+[[- How to get the API key from Dark Sky ® API|How to get the API key from Dark Sky ® API]]
