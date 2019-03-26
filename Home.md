@@ -15,4 +15,4 @@ For more information regarding the Dark Sky ® API, please visit https://darksky.
 
 
 ## Configuration
-[[- How to get the API key from Dark Sky ® API|How to get the API key from Dark Sky ® API]]
+- [[How to get the API key from Dark Sky ® API|How to get the API key from Dark Sky ® API]]
